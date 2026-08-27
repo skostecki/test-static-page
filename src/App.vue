@@ -6,10 +6,10 @@ const count = ref(0)
 
 <template>
   <main class="page">
-    <h1>Static Page Test</h1>
-    <p>A minimal Vue 3 + Vite static page.</p>
+    <h1>Vue Static Demo</h1>
+    <p>Simple demo page built with Vue 3 and Vite.</p>
     <button type="button" @click="count++">
-      Clicked {{ count }} times
+      Clicks: {{ count }}
     </button>
   </main>
 </template>
