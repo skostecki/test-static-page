@@ -49,3 +49,16 @@ body {
   border-color: #999;
   background: #fafafa;
 }
+
+.page .nav {
+  margin-top: 1.5rem;
+}
+
+.page a {
+  color: #2563eb;
+  text-decoration: none;
+}
+
+.page a:hover {
+  text-decoration: underline;
+}
